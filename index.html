@@ -68,6 +68,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 .play strong{display:block;font:700 18px Inter,sans-serif;line-height:1.1}
 .ghost{display:inline-flex;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;color:#fff;text-decoration:none;border:1.5px solid #6b80c4;font-weight:600}
 .note{font-size:14px;color:#b9c3e6;margin-top:14px}
+.plink{display:inline-flex;align-items:center;min-height:44px;color:#FFD43B;font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:4px}
 .phone{justify-self:center;align-self:end;width:min(360px,100%);display:block}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:left}.phone{width:min(320px,88%)}}
 </style>
@@ -84,6 +85,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <a class="ghost" href="#features"><span lang="en">See what it does</span><span lang="es">Ver qué hace</span></a>
 </div>
 <p class="note"><span lang="en">Free download · all features free for 7 days</span><span lang="es">Descarga gratis · todas las funciones gratis por 7 días</span></p>
+<p class="note"><a class="plink" href="/privacy/"><span lang="en">Privacy Policy →</span><span lang="es">Aviso de Privacidad →</span></a></p>
 </div>
 
 <svg class="phone" viewBox="0 0 360 700" role="img" aria-label="easycad on a phone: a 4 m by 3 m rectangle with lengths, right angles and its 12 m² area">
@@ -287,9 +289,26 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <style>
 footer{background:#0f1830;color:#c9d2ee;padding:36px 0}
 footer .wrap{display:flex;gap:18px 28px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-footer a{color:#fff}
+footer a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 footer .links{display:flex;gap:20px;flex-wrap:wrap}
 </style>
+<style>
+.pband{background:var(--navy);color:#fff;padding:40px 0}
+.pband .wrap{display:flex;gap:16px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pband h2{color:#fff;font-size:26px}
+.pband p{margin:6px 0 0;color:#cdd6f4}
+.pbtn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:14px;background:#FFD43B;color:#1F3A93;font-weight:700;text-decoration:none}
+</style>
+<section class="pband" aria-labelledby="pband-h">
+<div class="wrap">
+<div>
+<h2 id="pband-h"><span lang="en">Your privacy</span><span lang="es">Tu privacidad</span></h2>
+<p><span lang="en">easycad doesn't collect your personal data. Read the full policy.</span><span lang="es">easycad no recopila tus datos personales. Lee el aviso completo.</span></p>
+</div>
+<a class="pbtn" href="/privacy/"><span lang="en">Privacy Policy</span><span lang="es">Aviso de Privacidad</span></a>
+</div>
+</section>
+
 <footer>
 <div class="wrap">
 <span>© 2026 Alfonso Francisco Romero Pérez · AR Global</span>
