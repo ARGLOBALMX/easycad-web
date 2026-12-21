@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>easycad · Simple CAD for Android</title>
-<meta name="claude:search" content="Website for easycad, a simple CAD app for Android: draw connected lines and see lengths, angles and areas, then export to DXF. Navy and yellow landing page with a phone mock-up of the app, features, Free vs Pro pricing and a link to its privacy policy, in English and Spanish.">
-<meta name="description" content="easycad: draw lines that connect and see every measurement, angle and area. Export to DXF for AutoCAD. Simple CAD for Android.">
+<title>easycad · Simple CAD for Android, Mac and Windows</title>
+<meta name="claude:search" content="Website for easycad, a simple CAD app for Android, Mac and Windows: draw connected lines and see lengths, angles and areas, then export to DXF. Navy and yellow landing page with a phone mock-up of the app, features, Free vs Pro pricing and a link to its privacy policy, in English and Spanish.">
+<meta name="description" content="easycad: draw lines that connect and see every measurement, angle and area. Export to DXF for AutoCAD. Simple CAD for Android, Mac and Windows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,6 +45,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 </a>
 <nav class="nav" aria-label="Main">
 <a class="hide-sm" href="#features"><span lang="en">Features</span><span lang="es">Funciones</span></a>
+<a class="hide-sm" href="#download"><span lang="en">Download</span><span lang="es">Descargar</span></a>
 <a class="hide-sm" href="#pricing"><span lang="en">Pricing</span><span lang="es">Precio</span></a>
 <a href="/privacy/"><span lang="en">Privacy</span><span lang="es">Privacidad</span></a>
 <div class="lang" role="group" aria-label="Language / Idioma">
@@ -76,13 +77,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <div class="wrap">
 <div style="padding-bottom:56px">
 <h1><span lang="en">Draw it. <em>Measure it.</em> Done.</span><span lang="es">Dibuja. <em>Mide.</em> Listo.</span></h1>
-<p class="lead"><span lang="en">easycad is simple CAD for your phone. Draw lines that connect, and see every length, angle and area as you go.</span><span lang="es">easycad es CAD sencillo para tu teléfono. Dibuja líneas que se conectan y ve cada longitud, ángulo y área al instante.</span></p>
+<p class="lead"><span lang="en">easycad is simple CAD for your phone and your computer. Draw lines that connect, and see every length, angle and area as you go.</span><span lang="es">easycad es CAD sencillo para tu teléfono y tu computadora. Dibuja líneas que se conectan y ve cada longitud, ángulo y área al instante.</span></p>
 <div class="cta">
 <span class="play" role="note">
 <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M2 1.5 L15 14 L2 26.5 Z" fill="#34A853"></path><path d="M2 1.5 L20 11.5 L15 14 Z" fill="#FBBC04"></path><path d="M2 26.5 L20 16.5 L15 14 Z" fill="#EA4335"></path><path d="M20 11.5 L24 14 L20 16.5 L15 14 Z" fill="#4285F4"></path></svg>
 <span><small lang="en">COMING SOON ON</small><small lang="es">MUY PRONTO EN</small><strong>Google Play</strong></span>
 </span>
-<a class="ghost" href="#features"><span lang="en">See what it does</span><span lang="es">Ver qué hace</span></a>
+<a class="ghost" href="#download"><span lang="en">Mac &amp; Windows</span><span lang="es">Mac y Windows</span></a>
 </div>
 <p class="note"><span lang="en">Free download · all features free for 7 days</span><span lang="es">Descarga gratis · todas las funciones gratis por 7 días</span></p>
 <p class="note"><a class="plink" href="/privacy/"><span lang="en">Privacy Policy →</span><span lang="es">Aviso de Privacidad →</span></a></p>
@@ -146,13 +147,138 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 </section>
 
 <style>
+.plat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin-top:8px}
+.pcard{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.pcard .os{display:flex;align-items:center;gap:12px}
+.pcard .os svg{flex:none}
+.pcard h3{font-size:24px}
+.pcard p{margin:0;color:var(--muted)}
+.pcard ul{margin:0;padding-left:20px;color:var(--muted)}
+.pcard li{margin:4px 0}
+.soon{margin-top:auto;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;padding:0 18px;border-radius:12px;background:var(--soft);color:var(--ink);font-weight:600;border:1px dashed var(--line)}
+.soon i{width:9px;height:9px;border-radius:50%;background:var(--yellow);display:inline-block}
+.desk{display:block;width:100%;max-width:980px;margin:48px auto 0;height:auto}
+.dnote{color:var(--muted);font-size:15px;margin:28px 0 0;max-width:70ch}
+</style>
+<section class="sec alt" id="download">
+<div class="wrap">
+<h2><span lang="en">On your phone and on your computer</span><span lang="es">En tu teléfono y en tu computadora</span></h2>
+<p class="intro"><span lang="en">The same easycad on Android, Mac and Windows. Sketch on site with your phone, then finish at your desk with a mouse and a big screen. Drawings use the same file format on every device.</span><span lang="es">El mismo easycad en Android, Mac y Windows. Dibuja en obra con tu teléfono y termina en tu escritorio con ratón y pantalla grande. Los dibujos usan el mismo formato en todos los equipos.</span></p>
+<div class="plat">
+
+<article class="pcard">
+<div class="os"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F3A93"/><path d="M12 17a8 8 0 0 1 16 0z" fill="#3DDC84"/><circle cx="16.5" cy="14" r="1.2" fill="#1F3A93"/><circle cx="23.5" cy="14" r="1.2" fill="#1F3A93"/><rect x="12" y="18.5" width="16" height="11" rx="2" fill="#3DDC84"/><path d="M14 11l-1.6-2.4M26 11l1.6-2.4" stroke="#3DDC84" stroke-width="1.6" stroke-linecap="round"/></svg><h3>Android</h3></div>
+<p><span lang="en">Draw with your finger, right where you measure.</span><span lang="es">Dibuja con el dedo, justo donde mides.</span></p>
+<ul>
+<li><span lang="en">Phones and tablets, Android 8.0 or newer</span><span lang="es">Teléfonos y tabletas, Android 8.0 o superior</span></li>
+<li><span lang="en">Snap, Ortho, Guides and automatic 90°</span><span lang="es">Snap, Ortho, Guías y 90° automático</span></li>
+<li><span lang="en">7 days of Pro free, then a one-time purchase</span><span lang="es">7 días de Pro gratis y luego un pago único</span></li>
+</ul>
+<span class="soon"><i></i><span lang="en">Coming soon on Google Play</span><span lang="es">Muy pronto en Google Play</span></span>
+</article>
+
+<article class="pcard">
+<div class="os"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F3A93"/><rect x="8" y="10" width="24" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M5 29h30" stroke="#FFD43B" stroke-width="2.4" stroke-linecap="round"/><path d="M14 22 L26 22 L14 14 Z" fill="none" stroke="#FFD43B" stroke-width="1.6" stroke-linejoin="round"/></svg><h3>Mac</h3></div>
+<p><span lang="en">A real Mac app with menu bar and keyboard shortcuts.</span><span lang="es">Una app de Mac de verdad, con barra de menús y atajos de teclado.</span></p>
+<ul>
+<li><span lang="en">Lines, three-click arcs and circles</span><span lang="es">Líneas, arcos de tres clics y círculos</span></li>
+<li><span lang="en">Copy, cut, paste and duplicate (⌘C ⌘X ⌘V ⌘D)</span><span lang="es">Copiar, cortar, pegar y duplicar (⌘C ⌘X ⌘V ⌘D)</span></li>
+<li><span lang="en">Architectural feet and inches: 12'-6 1/2"</span><span lang="es">Pies y pulgadas arquitectónicos: 12'-6 1/2"</span></li>
+<li><span lang="en">Area colours, English and Spanish</span><span lang="es">Colores de área, inglés y español</span></li>
+</ul>
+<span class="soon"><i></i><span lang="en">Coming soon for Mac</span><span lang="es">Muy pronto para Mac</span></span>
+</article>
+
+<article class="pcard">
+<div class="os"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F3A93"/><g fill="#fff"><rect x="10" y="10" width="9.2" height="9.2" rx="1"/><rect x="20.8" y="10" width="9.2" height="9.2" rx="1"/><rect x="10" y="20.8" width="9.2" height="9.2" rx="1"/></g><rect x="20.8" y="20.8" width="9.2" height="9.2" rx="1" fill="#FFD43B"/></svg><h3>Windows</h3></div>
+<p><span lang="en">The same desktop app for Windows PCs.</span><span lang="es">La misma app de escritorio para PC con Windows.</span></p>
+<ul>
+<li><span lang="en">Windows 10 and 11</span><span lang="es">Windows 10 y 11</span></li>
+<li><span lang="en">Everything in the Mac version, with Ctrl shortcuts</span><span lang="es">Todo lo de la versión Mac, con atajos Ctrl</span></li>
+<li><span lang="en">Installs and updates from the Microsoft Store</span><span lang="es">Se instala y actualiza desde Microsoft Store</span></li>
+</ul>
+<span class="soon"><i></i><span lang="en">Coming soon on Microsoft Store</span><span lang="es">Muy pronto en Microsoft Store</span></span>
+</article>
+</div>
+
+<svg class="desk" viewBox="0 0 980 560" role="img" aria-label="easycad on a computer: tools at the top, Grid, Snap, Ortho buttons on the left, a floor plan with an arc and a circle in the middle, and lengths and areas in the side panel">
+<defs><pattern id="dg" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#e8eaef" stroke-width="1"/></pattern></defs>
+<rect x="60" y="6" width="860" height="514" rx="22" fill="#0b1020"/>
+<rect x="76" y="22" width="828" height="482" rx="8" fill="#fff"/>
+<path d="M20 520 H960 L930 552 H50 Z" fill="#c7ccd8"/><rect x="420" y="520" width="140" height="8" rx="4" fill="#aeb4c2"/>
+<!-- window bar -->
+<rect x="76" y="22" width="828" height="26" rx="8" fill="#eceef2"/><rect x="76" y="40" width="828" height="8" fill="#eceef2"/>
+<circle cx="92" cy="35" r="5" fill="#ff5f57"/><circle cx="108" cy="35" r="5" fill="#febc2e"/><circle cx="124" cy="35" r="5" fill="#28c840"/>
+<text x="490" y="39" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#6b7280">Casa — EasyCad</text>
+<!-- top bar -->
+<g font-family="Inter,sans-serif" font-size="11" font-weight="600">
+<rect x="88" y="58" width="22" height="22" rx="6" fill="#1F3A93"/><path d="M93 74 L105 74 L93 63 Z" fill="none" stroke="#fff" stroke-width="1.6"/>
+<text x="116" y="75" font-family="Nunito,sans-serif" font-size="17" font-weight="800" fill="#2D2D2D">easy<tspan fill="#1F3A93">cad</tspan></text>
+<rect x="210" y="57" width="300" height="26" rx="13" fill="#fff" stroke="#c9cfdb"/>
+<rect x="210" y="57" width="60" height="26" rx="13" fill="#dce3f7"/>
+<text x="240" y="74" text-anchor="middle" fill="#13245c">Line</text><text x="300" y="74" text-anchor="middle" fill="#374151">Arc</text><text x="360" y="74" text-anchor="middle" fill="#374151">Circle</text><text x="420" y="74" text-anchor="middle" fill="#374151">Select</text><text x="480" y="74" text-anchor="middle" fill="#374151">Pan</text>
+<rect x="760" y="57" width="48" height="26" rx="13" fill="#fff" stroke="#c9cfdb"/><text x="784" y="74" text-anchor="middle" fill="#1F3A93">m</text>
+<rect x="818" y="57" width="70" height="26" rx="13" fill="#dce3f7"/><text x="853" y="74" text-anchor="middle" fill="#13245c">ⓘ Info</text>
+</g>
+<line x1="76" y1="92" x2="904" y2="92" stroke="#e2e4e9"/>
+<!-- left rail -->
+<rect x="76" y="92" width="62" height="384" fill="#f7f8fa"/>
+<g font-family="Inter,sans-serif" font-size="9" font-weight="600" text-anchor="middle">
+<rect x="83" y="104" width="48" height="20" rx="5" fill="#dce3f7"/><text x="107" y="117" fill="#13245c">Grid</text>
+<rect x="83" y="130" width="48" height="20" rx="5" fill="#dce3f7"/><text x="107" y="143" fill="#13245c">Snap</text>
+<rect x="83" y="156" width="48" height="20" rx="5" fill="#dce3f7"/><text x="107" y="169" fill="#13245c">Ortho</text>
+<rect x="83" y="182" width="48" height="20" rx="5" fill="#fff" stroke="#d5dae3"/><text x="107" y="195" fill="#6b7280">Guides</text>
+<rect x="83" y="216" width="48" height="20" rx="5" fill="#dce3f7"/><text x="107" y="229" fill="#13245c">Angles</text>
+<rect x="83" y="242" width="48" height="20" rx="5" fill="#dce3f7"/><text x="107" y="255" fill="#13245c">Areas</text>
+<rect x="83" y="268" width="48" height="32" rx="5" fill="#fff" stroke="#d5dae3"/><rect x="101" y="273" width="12" height="12" rx="3" fill="#8fd3a1" stroke="#2B8A3E"/><text x="107" y="296" fill="#13245c">Fill</text>
+</g>
+<!-- canvas -->
+<rect x="138" y="92" width="526" height="384" fill="#fafaf7"/><rect x="138" y="92" width="526" height="384" fill="url(#dg)"/>
+<path d="M220 150 H460 V230 A60 60 0 0 1 460 350 V420 H220 Z" fill="#2F9E44" fill-opacity=".12"/>
+<g stroke="#1F3A93" stroke-width="3" fill="none" stroke-linecap="round"><path d="M220 150 H460 V230"/><path d="M460 230 A60 60 0 0 1 460 350"/><path d="M460 350 V420 H220 V150"/></g>
+<circle cx="580" cy="190" r="42" fill="#2F9E44" fill-opacity=".12" stroke="#1F3A93" stroke-width="3"/><circle cx="580" cy="190" r="2.5" fill="#1F3A93"/><path d="M580 190 H622" stroke="#1F3A93" stroke-dasharray="4 3"/>
+<g font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#1f2937" text-anchor="middle">
+<rect x="320" y="136" width="40" height="16" rx="4" fill="#fff"/><text x="340" y="148">8 m</text>
+<rect x="320" y="412" width="40" height="16" rx="4" fill="#fff"/><text x="340" y="424">8 m</text>
+<rect x="190" y="277" width="40" height="16" rx="4" fill="#fff"/><text x="210" y="289">9 m</text>
+<rect x="526" y="282" width="52" height="16" rx="4" fill="#fff"/><text x="552" y="294">6.28 m</text>
+<text x="601" y="186" font-size="10">R 1.4</text>
+<rect x="302" y="274" width="84" height="22" rx="11" fill="#ebfbee"/><text x="344" y="289" fill="#2B8A3E">A1 78.3 m²</text>
+</g>
+<g fill="#1F3A93"><circle cx="220" cy="150" r="4"/><circle cx="460" cy="150" r="4"/><circle cx="460" cy="230" r="4"/><circle cx="460" cy="350" r="4"/><circle cx="460" cy="420" r="4"/><circle cx="220" cy="420" r="4"/></g>
+<!-- side panel -->
+<rect x="664" y="92" width="240" height="384" fill="#f7f8fa"/><line x1="664" y1="92" x2="664" y2="476" stroke="#e2e4e9"/>
+<g font-family="Inter,sans-serif">
+<text x="680" y="120" font-size="14" font-weight="700" fill="#1f2937">Σ length  45.1 m  (7)</text>
+<text x="680" y="142" font-size="14" font-weight="700" fill="#2B8A3E">Σ area  84.5 m²  (2)</text>
+<text x="680" y="170" font-size="10" fill="#6b7280">Area colour</text>
+<g><rect x="680" y="178" width="20" height="20" rx="5" fill="#b8e2c4" stroke="#1F3A93" stroke-width="2"/><rect x="706" y="178" width="20" height="20" rx="5" fill="#f4b9b9"/><rect x="732" y="178" width="20" height="20" rx="5" fill="#b9cdf4"/><rect x="758" y="178" width="20" height="20" rx="5" fill="#e9eaec"/><rect x="784" y="178" width="20" height="20" rx="5" fill="#cfd2d6"/><rect x="810" y="178" width="20" height="20" rx="5" fill="#a5a9af"/></g>
+<line x1="680" y1="212" x2="888" y2="212" stroke="#e2e4e9"/>
+<text x="680" y="234" font-size="12" font-weight="600" fill="#1f2937">Lines</text>
+<g font-size="11" fill="#374151"><text x="680" y="254">L1</text><text x="888" y="254" text-anchor="end">8 m</text><text x="680" y="272">L2</text><text x="888" y="272" text-anchor="end">2.67 m</text><text x="680" y="290">L3  ⌒ arc</text><text x="888" y="290" text-anchor="end">6.28 m</text><text x="680" y="308">L4</text><text x="888" y="308" text-anchor="end">2.33 m</text></g>
+<text x="680" y="336" font-size="12" font-weight="600" fill="#1f2937">Areas</text>
+<g font-size="11"><text x="680" y="356" fill="#374151">A1</text><text x="888" y="356" text-anchor="end" font-weight="700" fill="#2B8A3E">78.3 m²</text><text x="680" y="374" fill="#374151">C1</text><text x="888" y="374" text-anchor="end" font-weight="700" fill="#2B8A3E">6.2 m²</text></g>
+<rect x="680" y="400" width="208" height="30" rx="15" fill="#dce3f7"/><text x="784" y="420" text-anchor="middle" font-size="12" font-weight="600" fill="#13245c">DXF (AutoCAD)</text>
+<rect x="680" y="438" width="100" height="28" rx="14" fill="#fff" stroke="#c9cfdb"/><text x="730" y="457" text-anchor="middle" font-size="11" fill="#1F3A93">SVG</text>
+<rect x="788" y="438" width="100" height="28" rx="14" fill="#fff" stroke="#c9cfdb"/><text x="838" y="457" text-anchor="middle" font-size="11" fill="#1F3A93">CSV</text>
+</g>
+<!-- status bar -->
+<rect x="76" y="476" width="828" height="28" fill="#f1f2f5"/>
+<g font-family="Inter,sans-serif" font-size="10" fill="#6b7280"><text x="90" y="494">X 4.25   Y 2.80 m</text><text x="220" y="494">Grid 0.5 m</text><text x="320" y="494">Click to add the next line · Esc to finish</text>
+<text x="690" y="494" font-weight="700" fill="#1f2937">Σ length 45.1 m (7)</text><text x="890" y="494" text-anchor="end" font-weight="700" fill="#2B8A3E">Σ area 84.5 m²</text></g>
+</svg>
+<p class="dnote"><span lang="en">Want to know when the Mac and Windows versions are ready? Write to <a href="mailto:arglobal3000@gmail.com?subject=easycad%20Mac%20%2F%20Windows">arglobal3000@gmail.com</a>.</span><span lang="es">¿Quieres saber cuándo estén listas las versiones para Mac y Windows? Escribe a <a href="mailto:arglobal3000@gmail.com?subject=easycad%20Mac%20%2F%20Windows">arglobal3000@gmail.com</a>.</span></p>
+</div>
+</section>
+
+<style>
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;counter-reset:s}
 .step{border-top:3px solid var(--navy2);padding-top:16px}
 .step h3{font-size:20px;margin-bottom:6px}
 .step p{margin:0;color:var(--muted)}
 .step .n{font:800 15px Nunito,sans-serif;color:var(--navy2)}
 </style>
-<section class="sec alt" id="how">
+<section class="sec" id="how">
 <div class="wrap">
 <h2><span lang="en">From sketch to AutoCAD in three steps</span><span lang="es">Del boceto a AutoCAD en tres pasos</span></h2>
 <p class="intro"><span lang="en">No training needed. If you can draw on paper, you can use easycad.</span><span lang="es">No necesitas capacitación. Si sabes dibujar en papel, sabes usar easycad.</span></p>
@@ -174,7 +300,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 .plan.pro li::before{background-color:var(--yellow);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='%231F3A93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .tag{display:inline-block;background:var(--yellow);color:#1F3A93;font-weight:700;font-size:13px;padding:4px 10px;border-radius:10px;margin-bottom:12px}
 </style>
-<section class="sec" id="pricing">
+<section class="sec alt" id="pricing">
 <div class="wrap">
 <h2><span lang="en">Try everything free for 7 days</span><span lang="es">Prueba todo gratis por 7 días</span></h2>
 <p class="intro"><span lang="en">Download free. After the trial, drawing and measuring stay free forever. Unlock Pro once to keep exporting.</span><span lang="es">Descarga gratis. Después de la prueba, dibujar y medir sigue siendo gratis para siempre. Desbloquea Pro una sola vez para seguir exportando.</span></p>
@@ -194,7 +320,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <span class="tag"><span lang="en">7 days free</span><span lang="es">7 días gratis</span></span>
 <h3 style="color:#fff">Pro</h3>
 <p class="price"><span lang="en">One-time</span><span lang="es">Pago único</span></p>
-<p class="sub"><span lang="en">Price shown in Google Play, in your currency</span><span lang="es">El precio aparece en Google Play, en tu moneda</span></p>
+<p class="sub"><span lang="en">Price shown in each store, in your currency</span><span lang="es">El precio aparece en cada tienda, en tu moneda</span></p>
 <ul>
 <li><span lang="en">Everything in Free</span><span lang="es">Todo lo de Free</span></li>
 <li><span lang="en">Export to DXF for AutoCAD, BricsCAD, LibreCAD</span><span lang="es">Exporta a DXF para AutoCAD, BricsCAD, LibreCAD</span></li>
@@ -257,7 +383,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     ['area', 'Areas and totals', 'Áreas y totales', 'Closed shapes are found automatically with their area and perimeter. Σ length and Σ area are always on screen, and the Quantities list sums everything up.', 'Las figuras cerradas se detectan solas con su área y perímetro. Σ longitud y Σ área siempre están en pantalla, y la lista de cantidades lo suma todo.'],
     ['guide', 'Guides and perfect 90°', 'Guías y 90° perfectos', 'Alignment guides stop your line exactly in line with other points, and the next line snaps to a true right angle. Rectangles close perfectly.', 'Las guías de alineación detienen tu línea justo alineada con otros puntos y la siguiente se ajusta a un ángulo recto exacto. Los rectángulos cierran perfecto.'],
     ['export', 'Export to AutoCAD', 'Exporta a AutoCAD', 'Send a DXF with lines, measurements and areas on separate layers. Opens in AutoCAD, BricsCAD and LibreCAD. Quantities go to Excel as CSV.', 'Envía un DXF con líneas, medidas y áreas en capas separadas. Abre en AutoCAD, BricsCAD y LibreCAD. Las cantidades van a Excel como CSV.'],
-    ['lock', 'Private and offline', 'Privado y sin conexión', 'No account, no ads, no tracking. Your drawings stay on your phone and the app works anywhere, even without signal.', 'Sin cuenta, sin anuncios, sin rastreo. Tus dibujos se quedan en tu teléfono y la app funciona en cualquier lugar, incluso sin señal.']
+    ['lock', 'Private and offline', 'Privado y sin conexión', 'No account, no ads, no tracking. Your drawings stay on your device and the app works anywhere, even without internet.', 'Sin cuenta, sin anuncios, sin rastreo. Tus dibujos se quedan en tu dispositivo y la app funciona en cualquier lugar, incluso sin internet.']
   ];
   document.getElementById('feat').innerHTML = feats.map(([i, te, ts, de, ds]) =>
     `<article class="card"><div class="ico"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">${ico[i]}</svg></div>` +
@@ -279,7 +405,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
     root.lang = l;
     document.getElementById('b-en').setAttribute('aria-pressed', l === 'en');
     document.getElementById('b-es').setAttribute('aria-pressed', l === 'es');
-    document.title = l === 'es' ? 'easycad · CAD sencillo para Android' : 'easycad · Simple CAD for Android';
+    document.title = l === 'es' ? 'easycad · CAD sencillo para Android, Mac y Windows' : 'easycad · Simple CAD for Android, Mac and Windows';
     try { localStorage.setItem('easycad-lang', l); } catch (e) {}
   };
   let saved = null;
