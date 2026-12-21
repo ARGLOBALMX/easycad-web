@@ -1,6 +1,6 @@
-# easycad website
+# Easy-Cad website
 
-Website for **easycad**, simple CAD for Android: draw lines that connect and see every length, angle and area.
+Website for **Easy-Cad**, simple CAD for Android: draw lines that connect and see every length, angle and area.
 
 - `index.html` — the website (English / Español), linking to the privacy policy page.
 - `terms/index.html` — Terms of Service: https://easy-cad.top/terms/
