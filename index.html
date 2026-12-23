@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Easy-Cad · Simple CAD for Android, Mac and Windows</title>
-<meta name="claude:search" content="Website for Easy-Cad, a simple CAD app for Android, Mac and Windows: draw connected lines and see lengths, angles and areas, then export to DXF. Navy and yellow landing page with a phone mock-up of the app, features, 7-day trial and one-time purchase pricing and a link to its privacy policy, in English and Spanish.">
-<meta name="description" content="Easy-Cad: draw lines that connect and see every measurement, angle and area. Export to DXF for AutoCAD. Simple CAD for Android, Mac and Windows.">
+<meta name="claude:search" content="Website for Easy-Cad, a simple CAD app for Android, Mac and Windows: draw connected lines and see lengths, angles and areas, and import and export AutoCAD DXF plans. Navy and yellow landing page with a phone mock-up of the app, features, 7-day trial and one-time purchase pricing and a link to its privacy policy, in English and Spanish.">
+<meta name="description" content="Easy-Cad: draw lines that connect and see every measurement, angle and area. Import and export DXF plans from AutoCAD. Simple CAD for Android, Mac and Windows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -45,6 +45,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 </a>
 <nav class="nav" aria-label="Main">
 <a class="hide-sm" href="#features"><span lang="en">Features</span><span lang="es">Funciones</span></a>
+<a class="hide-sm" href="#import"><span lang="en">Import DXF</span><span lang="es">Importar DXF</span></a>
 <a class="hide-sm" href="#download"><span lang="en">Download</span><span lang="es">Descargar</span></a>
 <a class="hide-sm" href="#pricing"><span lang="en">Pricing</span><span lang="es">Precio</span></a>
 <a href="/privacy/"><span lang="en">Privacy</span><span lang="es">Privacidad</span></a>
@@ -77,7 +78,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <div class="wrap">
 <div style="padding-bottom:56px">
 <h1><span lang="en">Draw it. <em>Measure it.</em> Done.</span><span lang="es">Dibuja. <em>Mide.</em> Listo.</span></h1>
-<p class="lead"><span lang="en">Easy-Cad is simple CAD for your phone and your computer. Draw lines that connect, and see every length, angle and area as you go.</span><span lang="es">Easy-Cad es CAD sencillo para tu teléfono y tu computadora. Dibuja líneas que se conectan y ve cada longitud, ángulo y área al instante.</span></p>
+<p class="lead"><span lang="en">Easy-Cad is simple CAD for your phone and your computer. Draw lines that connect, and see every length, angle and area as you go. Or open your AutoCAD plans in DXF.</span><span lang="es">Easy-Cad es CAD sencillo para tu teléfono y tu computadora. Dibuja líneas que se conectan y ve cada longitud, ángulo y área al instante. O abre tus planos de AutoCAD en DXF.</span></p>
 <div class="cta">
 <span class="play" role="note">
 <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path d="M2 1.5 L15 14 L2 26.5 Z" fill="#34A853"></path><path d="M2 1.5 L20 11.5 L15 14 Z" fill="#FBBC04"></path><path d="M2 26.5 L20 16.5 L15 14 Z" fill="#EA4335"></path><path d="M20 11.5 L24 14 L20 16.5 L15 14 Z" fill="#4285F4"></path></svg>
@@ -147,6 +148,49 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 </section>
 
 <style>
+.imp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center}
+.imp ol{margin:18px 0 0;padding-left:22px;display:grid;gap:12px}
+.imp li::marker{font-weight:700;color:var(--navy2)}
+.imp li p{margin:2px 0 0;color:var(--muted)}
+.imp .fine{color:var(--muted);font-size:14.5px;margin:20px 0 0}
+.plan-pic{display:block;width:100%;height:auto}
+@media(max-width:860px){.imp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="import" style="padding-top:0">
+<div class="wrap imp">
+<div>
+<h2><span lang="en">Open your AutoCAD plans</span><span lang="es">Abre tus planos de AutoCAD</span></h2>
+<p class="intro" style="margin-bottom:0"><span lang="en">Import the DXF your architect sent and measure only what you need.</span><span lang="es">Importa el DXF que te mandó tu arquitecto y mide solo lo que necesitas.</span></p>
+<ol>
+<li><strong><span lang="en">Choose the layers</span><span lang="es">Elige las capas</span></strong><p><span lang="en">Keep the walls, leave out furniture or trees, and check the unit and the size.</span><span lang="es">Quédate con los muros, deja fuera muebles o árboles, y confirma la unidad y el tamaño.</span></p></li>
+<li><strong><span lang="en">Open a clean plan</span><span lang="es">Abre un plano limpio</span></strong><p><span lang="en">It comes in as thin lines, with no measurements on top.</span><span lang="es">Entra con líneas delgadas, sin medidas encima.</span></p></li>
+<li><strong><span lang="en">Measure just one room</span><span lang="es">Mide solo un cuarto</span></strong><p><span lang="en">Select its walls and choose MLine: lengths, angles and area appear.</span><span lang="es">Selecciona sus muros y elige MLínea: aparecen longitudes, ángulos y área.</span></p></li>
+</ol>
+<p class="fine"><span lang="en">Reads 2D lines, polylines, arcs, circles, curves and blocks. Text, dimensions, hatches and 3D are left out. Have a DWG? Save it as DXF first.</span><span lang="es">Lee líneas, polilíneas, arcos, círculos, curvas y bloques en 2D. No importa textos, cotas, sombreados ni 3D. ¿Tienes un DWG? Guárdalo antes como DXF.</span></p>
+</div>
+<svg class="plan-pic" viewBox="0 0 560 400" role="img" aria-label="An imported floor plan in thin grey lines, with one room turned into measured lines: 5 m by 3 m, 15 m²">
+<rect x="1" y="1" width="558" height="398" rx="20" fill="var(--bg)" stroke="var(--line)"/>
+<g stroke="light-dark(#8a93a3,#7c879b)" stroke-width="2" fill="none" style="stroke:light-dark(#8a93a3,#7c879b)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 50H520V350H40Z M48 58H512V342H48Z"/>
+<path d="M300 58V150M300 200V342M48 210H120M170 210H300M300 230H400M450 230H512"/>
+<path d="M300 200A50 50 0 0 1 350 150M300 150H350M170 210A50 50 0 0 0 120 260M120 210V260M450 230A50 50 0 0 0 400 180M400 230V180"/>
+<path d="M66 240H140V320H66ZM66 262H140M190 326V300H270V326M200 300V280H260V300"/>
+<circle cx="478" cy="308" r="16"/><path d="M330 326V290H390V326M420 336V300H446V336"/>
+<path d="M330 70H380V110H330ZM440 70H500V130H440Z"/><circle cx="470" cy="100" r="18"/>
+</g>
+<path d="M48 58H300V210H48Z" fill="#2F9E44" fill-opacity=".12" stroke="none"/>
+<path d="M48 58H300V210H48Z" fill="none" style="stroke:var(--navy2)" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#fff" style="stroke:var(--navy2)" stroke-width="3"><circle cx="48" cy="58" r="5"/><circle cx="300" cy="58" r="5"/><circle cx="300" cy="210" r="5"/><circle cx="48" cy="210" r="5"/></g>
+<g font-family="Inter,sans-serif" font-weight="600" font-size="15" text-anchor="middle">
+<rect x="138" y="68" width="72" height="24" rx="7" fill="var(--bg)"/><text x="174" y="85" fill="var(--ink)">5.00 m</text>
+<g transform="rotate(-90 72 134)"><rect x="36" y="122" width="72" height="24" rx="7" fill="var(--bg)"/><text x="72" y="139" fill="var(--ink)">3.00 m</text></g>
+<rect x="124" y="122" width="116" height="30" rx="15" fill="#EBFBEE"/><text x="182" y="142" fill="#2B8A3E">A1 15 m²</text>
+</g>
+</svg>
+</div>
+</section>
+
+<style>
 .plat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin-top:8px}
 .pcard{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
 .pcard .os{display:flex;align-items:center;gap:12px}
@@ -172,6 +216,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <ul>
 <li><span lang="en">Phones and tablets, Android 8.0 or newer</span><span lang="es">Teléfonos y tabletas, Android 8.0 o superior</span></li>
 <li><span lang="en">Snap, Ortho, Guides and automatic 90°</span><span lang="es">Snap, Ortho, Guías y 90° automático</span></li>
+<li><span lang="en">Imports and exports DXF (AutoCAD)</span><span lang="es">Importa y exporta DXF (AutoCAD)</span></li>
 <li><span lang="en">7-day free trial, then a one-time purchase</span><span lang="es">7 días de prueba gratis y luego un pago único</span></li>
 </ul>
 <span class="soon"><i></i><span lang="en">Coming soon on Google Play</span><span lang="es">Muy pronto en Google Play</span></span>
@@ -181,6 +226,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <div class="os"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#1F3A93"/><rect x="8" y="10" width="24" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M5 29h30" stroke="#FFD43B" stroke-width="2.4" stroke-linecap="round"/><path d="M14 22 L26 22 L14 14 Z" fill="none" stroke="#FFD43B" stroke-width="1.6" stroke-linejoin="round"/></svg><h3>Mac</h3></div>
 <p><span lang="en">A real Mac app with menu bar and keyboard shortcuts.</span><span lang="es">Una app de Mac de verdad, con barra de menús y atajos de teclado.</span></p>
 <ul>
+<li><span lang="en">Imports and exports DXF (AutoCAD)</span><span lang="es">Importa y exporta DXF (AutoCAD)</span></li>
 <li><span lang="en">Lines, three-click arcs and circles</span><span lang="es">Líneas, arcos de tres clics y círculos</span></li>
 <li><span lang="en">Copy, cut, paste and duplicate (⌘C ⌘X ⌘V ⌘D)</span><span lang="es">Copiar, cortar, pegar y duplicar (⌘C ⌘X ⌘V ⌘D)</span></li>
 <li><span lang="en">Architectural feet and inches: 12'-6 1/2"</span><span lang="es">Pies y pulgadas arquitectónicos: 12'-6 1/2"</span></li>
@@ -194,6 +240,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <p><span lang="en">The same desktop app for Windows PCs.</span><span lang="es">La misma app de escritorio para PC con Windows.</span></p>
 <ul>
 <li><span lang="en">Windows 10 and 11</span><span lang="es">Windows 10 y 11</span></li>
+<li><span lang="en">Imports and exports DXF (AutoCAD)</span><span lang="es">Importa y exporta DXF (AutoCAD)</span></li>
 <li><span lang="en">Lines, three-click arcs and circles</span><span lang="es">Líneas, arcos de tres clics y círculos</span></li>
 <li><span lang="en">Copy, cut, paste and duplicate (Ctrl+C, X, V, D)</span><span lang="es">Copiar, cortar, pegar y duplicar (Ctrl+C, X, V, D)</span></li>
 <li><span lang="en">Architectural feet and inches: 12'-6 1/2"</span><span lang="es">Pies y pulgadas arquitectónicos: 12'-6 1/2"</span></li>
@@ -314,7 +361,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <ul>
 <li><span lang="en">Every feature, no limits</span><span lang="es">Todas las funciones, sin límites</span></li>
 <li><span lang="en">Unlimited projects</span><span lang="es">Proyectos ilimitados</span></li>
-<li><span lang="en">Export to DXF, CSV and SVG</span><span lang="es">Exporta a DXF, CSV y SVG</span></li>
+<li><span lang="en">Import DXF; export DXF, CSV and SVG</span><span lang="es">Importa DXF; exporta DXF, CSV y SVG</span></li>
 <li><span lang="en">Your projects stay saved and are there when you buy</span><span lang="es">Tus proyectos se conservan para cuando la compres</span></li>
 </ul>
 </div>
@@ -326,7 +373,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <ul>
 <li><span lang="en">Draw connected lines with Snap, Ortho and Guides</span><span lang="es">Dibuja líneas conectadas con Snap, Ortho y Guías</span></li>
 <li><span lang="en">Lengths, angles, areas and totals on screen</span><span lang="es">Longitudes, ángulos, áreas y totales en pantalla</span></li>
-<li><span lang="en">Export to DXF for AutoCAD, BricsCAD, LibreCAD</span><span lang="es">Exporta a DXF para AutoCAD, BricsCAD, LibreCAD</span></li>
+<li><span lang="en">Import and export DXF for AutoCAD, BricsCAD, LibreCAD</span><span lang="es">Importa y exporta DXF para AutoCAD, BricsCAD, LibreCAD</span></li>
 <li><span lang="en">Quantities to CSV for Excel, and SVG drawings at real scale</span><span lang="es">Cantidades a CSV para Excel y dibujos SVG a escala real</span></li>
 <li><span lang="en">Unlimited projects</span><span lang="es">Proyectos ilimitados</span></li>
 </ul>
@@ -360,7 +407,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 
 <footer>
 <div class="wrap">
-<span>© 2026 Alfonso Francisco Romero Pérez · AR Global</span>
+<span>© 2026 Alfonso Francisco Romero Pérez · AR Global<br><small><span lang="en">AutoCAD is a registered trademark of Autodesk, Inc. Easy-Cad is not affiliated with Autodesk.</span><span lang="es">AutoCAD es una marca registrada de Autodesk, Inc. Easy-Cad no está afiliada a Autodesk.</span></small></span>
 <span class="links">
 <a href="/privacy/"><span lang="en">Privacy Policy</span><span lang="es">Aviso de Privacidad</span></a>
 <a href="/terms/"><span lang="en">Terms of Service</span><span lang="es">Términos de servicio</span></a>
