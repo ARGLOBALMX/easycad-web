@@ -70,6 +70,7 @@ SECTIONS = [
   h("Arc", "Arco"), ol(("Press [[A]] and click the start.", "Pulsa [[A]] y haz clic en el inicio."), ("Click the end.", "Haz clic en el final."), ("Move the mouse to bend the curve and click.", "Mueve el ratón para curvar y haz clic.")),
   p("For an exact arc, type the distance between the ends and press [[Enter]], then type the radius and press [[Enter]].", "Para un arco exacto, teclea la distancia entre los extremos y pulsa [[Enter]]; luego teclea el radio y pulsa [[Enter]]."),
   h("Circle", "Círculo"), p("Press [[C]], click the centre and click again to set the radius. Or type the radius and press [[Enter]].", "Pulsa [[C]], haz clic en el centro y otra vez para fijar el radio. O teclea el radio y pulsa [[Enter]]."),
+  h("Change them later", "Cambiarlos después"), p("Select the arc and drag the point in its middle: the ends stay in place. Select the circle and drag a point on its edge to change the radius. For an exact size, type the radius in the Info panel.", "Selecciona el arco y arrastra el punto de en medio: los extremos no se mueven. Selecciona el círculo y arrastra un punto del borde para cambiar el radio. Para una medida exacta, escribe el radio en el panel Info."),
   tip("Arcs join lines at their ends, so they can close a room. Its area includes the curved part.", "Los arcos se unen a las líneas por sus extremos, así que pueden cerrar un cuarto. Su área incluye la parte curva."),
  ]),
  ("text-arrows", "Text and arrows", "Texto y flechas", "Name rooms and point things out.", "Pon nombre a los cuartos y señala detalles.", [
