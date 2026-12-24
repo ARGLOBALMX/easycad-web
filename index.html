@@ -48,7 +48,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <a class="hide-sm" href="#import"><span lang="en">Import DXF</span><span lang="es">Importar DXF</span></a>
 <a class="hide-sm" href="#download"><span lang="en">Download</span><span lang="es">Descargar</span></a>
 <a class="hide-sm" href="#pricing"><span lang="en">Pricing</span><span lang="es">Precio</span></a>
-<a href="/privacy/"><span lang="en">Privacy</span><span lang="es">Privacidad</span></a>
+<a href="/help/"><span lang="en">Help</span><span lang="es">Ayuda</span></a>
+<a class="hide-sm" href="/privacy/"><span lang="en">Privacy</span><span lang="es">Privacidad</span></a>
 <div class="lang" role="group" aria-label="Language / Idioma">
 <button type="button" id="b-en" aria-pressed="true">English</button>
 <button type="button" id="b-es" aria-pressed="false">Español</button>
@@ -343,6 +344,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 .plan .price{font:800 34px Nunito,sans-serif;margin:10px 0 2px}
 .plan .sub{color:var(--muted);margin:0 0 18px}
 .plan.pro .sub{color:#cdd6f4}
+.plan .sub.first{margin:8px 0 14px}
+.plan .sub.small{font-size:14.5px;line-height:1.5}
+.prices{margin:0 0 14px;border-top:1px solid #ffffff38}
+.prices div{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid #ffffff38}
+.prices dt{font-weight:600;font-size:18px}
+.prices dd{margin:0;font:800 28px Nunito,sans-serif;font-variant-numeric:tabular-nums}
 .plan ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .plan li{display:flex;gap:10px;align-items:flex-start}
 .plan li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
@@ -352,7 +359,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <section class="sec alt" id="pricing">
 <div class="wrap">
 <h2><span lang="en">Try everything free for 7 days</span><span lang="es">Prueba todo gratis por 7 días</span></h2>
-<p class="intro"><span lang="en">On Android and Windows, every feature is included for 7 days. After that, buy Easy-Cad once to keep using it. No subscription.</span><span lang="es">En Android y Windows, todas las funciones están incluidas durante 7 días. Después, compra Easy-Cad una sola vez para seguir usándola. Sin suscripción.</span></p>
+<p class="intro"><span lang="en">On Mac, Windows and Android, every feature is included for 7 days. After that, buy Easy-Cad once to keep using it. No automatic charges and no subscription.</span><span lang="es">En Mac, Windows y Android, todas las funciones están incluidas durante 7 días. Después, compra Easy-Cad una sola vez para seguir usándola. Sin cobros automáticos ni suscripción.</span></p>
 <div class="plans">
 <div class="plan">
 <h3><span lang="en">Free trial</span><span lang="es">Prueba gratis</span></h3>
@@ -368,8 +375,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-off
 <div class="plan pro">
 <span class="tag"><span lang="en">No subscription</span><span lang="es">Sin suscripción</span></span>
 <h3 style="color:#fff">Easy-Cad</h3>
-<p class="price"><span lang="en">One-time</span><span lang="es">Pago único</span></p>
-<p class="sub"><span lang="en">Price shown in each store, in your currency</span><span lang="es">El precio aparece en cada tienda, en tu moneda</span></p>
+<p class="sub first"><span lang="en">Pay once. Launch price for the first 3 months.</span><span lang="es">Pago único. Precio de lanzamiento durante los primeros 3 meses.</span></p>
+<dl class="prices">
+<div><dt>Mac</dt><dd>$29.99</dd></div>
+<div><dt>Windows</dt><dd>$29.99</dd></div>
+<div><dt>Android</dt><dd>$9.99</dd></div>
+</dl>
+<p class="sub small"><span lang="en">US dollars, same price in every country. Your store may show it in your currency and add taxes. Each version is bought separately.</span><span lang="es">Dólares estadounidenses, mismo precio en todos los países. Tu tienda puede mostrarlo en tu moneda y sumar impuestos. Cada versión se compra por separado.</span></p>
 <ul>
 <li><span lang="en">Draw connected lines with Snap, Ortho and Guides</span><span lang="es">Dibuja líneas conectadas con Snap, Ortho y Guías</span></li>
 <li><span lang="en">Lengths, angles, areas and totals on screen</span><span lang="es">Longitudes, ángulos, áreas y totales en pantalla</span></li>
@@ -409,6 +421,7 @@ footer .links{display:flex;gap:20px;flex-wrap:wrap}
 <div class="wrap">
 <span>© 2026 Alfonso Francisco Romero Pérez · AR Global<br><small><span lang="en">AutoCAD is a registered trademark of Autodesk, Inc. Easy-Cad is not affiliated with Autodesk.</span><span lang="es">AutoCAD es una marca registrada de Autodesk, Inc. Easy-Cad no está afiliada a Autodesk.</span></small></span>
 <span class="links">
+<a href="/help/"><span lang="en">Help</span><span lang="es">Ayuda</span></a>
 <a href="/privacy/"><span lang="en">Privacy Policy</span><span lang="es">Aviso de Privacidad</span></a>
 <a href="/terms/"><span lang="en">Terms of Service</span><span lang="es">Términos de servicio</span></a>
 <a href="mailto:arglobal3000@gmail.com">arglobal3000@gmail.com</a>
